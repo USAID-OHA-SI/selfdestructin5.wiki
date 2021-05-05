@@ -1,5 +1,6 @@
 Visioning
 - [Google Slides](https://docs.google.com/presentation/d/1Nx8-VX8dd7yTBe4dwh8r4Mj2Mvt-b86VJ1Oc3jtMd6E/edit)
+
 Useful links
 - [https://www.washingtonpost.com/graphics/2020/health/covid-vaccine-states-distribution-doses/](https://www.washingtonpost.com/graphics/2020/health/covid-vaccine-states-distribution-doses/)
 - [https://blog.ceshine.net/post/playing-with-rstudio-gt-r-package/](https://blog.ceshine.net/post/playing-with-rstudio-gt-r-package/)
